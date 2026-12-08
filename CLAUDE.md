@@ -7,6 +7,9 @@ Mobile-first installable web app (PWA): scan a business card, extract details wi
 - Updates reach every installed device seamlessly.
 - Leads stay in `localStorage` for now. Sync comes only after the look and features are final.
 
+## Plan
+Check `PLAN.md` before starting a feature, follow its branch workflow, and update its progress when you finish.
+
 ## Run and deploy
 - Preview: `python -m http.server 8080 --directory app`
 - Deploy: `firebase deploy`
