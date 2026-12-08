@@ -1,0 +1,16 @@
+# Firebase local cache and logs
+.firebase/
+firebase-debug.log*
+
+# Personal Claude Code settings and notes
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets and dependencies
+.env
+.env.*
+node_modules/
+
+# OS clutter
+Thumbs.db
+.DS_Store
